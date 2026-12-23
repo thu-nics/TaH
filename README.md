@@ -50,7 +50,7 @@ Think-at-Hard (TaH) improves LLM reasoning by running extra latent iterations on
 
 * [2026/10] We released the TaH2 [code](https://github.com/thu-nics/TaH/tree/main), [models](https://huggingface.co/collections/nics-efc/tah2), and [training data](https://huggingface.co/datasets/nics-efc/TaH2-amteam-tool).
 
-* [2026/09] We introduced TaH2 in [Improving Test-Time Scaling with Adaptive Looped Transformers](https://arxiv.org/abs/2609.35748), our paper was featured as the #2 Paper of the Day on [Huggingface Daily Papers](https://huggingface.co/papers/date/2025-09-29)
+* [2026/09] We introduced TaH2 in [Improving Test-Time Scaling with Adaptive Looped Transformers](https://arxiv.org/abs/2609.35748), our paper was featured as the #2 Paper of the Day on [Huggingface Daily Papers](https://huggingface.co/papers/date/2026-09-29)
 
 * [2025/11] We released the [TaH-plus-1.7B](https://huggingface.co/nics-efc/TaH-plus-1.7B) checkpoint. The model is finetuned from [Qwen3-1.7B-Base](https://huggingface.co/Qwen/Qwen3-1.7B-Base) using 100K samples from the [OpenR1](https://huggingface.co/datasets/open-r1/Mixture-of-Thoughts) dataset, capable of QA, math, and coding. 
 
